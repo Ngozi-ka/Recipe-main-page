@@ -73,12 +73,12 @@ li > span {
   padding: 0 1rem;
 }
 
-li::marker{
-    color: rgb(163, 70, 4);
+li::marker {
+  color: rgb(163, 70, 4);
 }
 
 .ingredients {
-padding: 1rem 0;
+  padding: 1rem 0;
   box-shadow: 1px 1px 1px rgba(128, 128, 128, 0.103);
 }
 
@@ -95,19 +95,31 @@ padding: 1rem 0;
   line-height: 1.2rem;
 }
 
-.nutrition > table{
-    width: 100%;
+.nutrition > table {
+  width: 100%;
 }
 
-.nutrition > table > tbody tr{
-    height: 30px;
+.nutrition > table > tbody tr {
+  height: 30px;
 }
 
-.nutrition > table > tbody td{
-    border-bottom: 1px solid #3333332d;
+.nutrition > table > tbody td {
+  border-bottom: 1px solid #3333332d;
 }
 
-.new{
-    color:  rgb(131, 17, 17);
-    font-weight: 600;
+.new {
+  color: rgb(131, 17, 17);
+  font-weight: 600;
+}
+
+@media (max-width: 450px) {
+  body {
+    padding: 0;
+  }
+  .description {
+    font-size: 11px;
+  }
+  .description > h3 {
+    font-size: 20px;
+  }
 }
